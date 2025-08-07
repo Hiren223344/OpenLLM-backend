@@ -1,0 +1,930 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "Provider-1/DeepSeek-R1",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "Deepseek Model",
+      "owner_cost_per_million_tokens": 2.00
+    },
+    {
+      "id": "Provider-2/gpt-4o",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "GPT 4o Model",
+      "owner_cost_per_million_tokens": 5.00
+    },
+    {
+      "id": "Provider-3/DeepSeek-R1",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 3",
+      "permission": [],
+      "description": "Deepseek Model provided by the official API",
+      "owner_cost_per_million_tokens": 2.00
+    },
+    {
+      "id": "Provider-3/o3-mini",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "OpenAI",
+      "permission": [],
+      "description": "OpenAI's o3-mini is a cost-effective and fast reasoning model...",
+      "owner_cost_per_million_tokens": 4.40
+    },
+    {
+      "id": "Provider-3/flux-1.1-ultra",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "TypeGPT",
+      "permission": [],
+      "description": "High-quality image generation model for creating detailed visuals from text prompts.",
+      "owner_cost_per_million_tokens": 8.00,
+      "type": "image"
+    },
+    {
+      "id": "Provider-3/gpt-4.1-mini",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 3",
+      "permission": [],
+      "description": "GPT 4.1 Mini Model provided by the official API",
+      "owner_cost_per_million_tokens": 1.60
+    },
+    {
+      "id": "Provider-4/DeepSeek-R1",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider4",
+      "permission": [],
+      "description": "DeepSeek-R1 Model",
+      "owner_cost_per_million_tokens": 3.50
+    },
+    {
+      "id": "Provider-4/DeepSeek-R1-Distill-Llama-70B",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider4",
+      "permission": [],
+      "description": "DeepSeek-R1-Distill-Llama-70B 70b (Llama) Model",
+      "owner_cost_per_million_tokens": 2.00
+    },
+    {
+      "id": "Provider-4/DeepSeekV3",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider4",
+      "permission": [],
+      "description": "DeepSeek-V3 Model",
+      "owner_cost_per_million_tokens": 1.50
+    },
+    {
+      "id": "Provider-5/gpt-4.1-nano",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "GPT-4.1-nano model",
+      "owner_cost_per_million_tokens": 0.60
+    },
+    {
+      "id": "Provider-5/gpt-4.1-mini",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "GPT-4.1-mini model",
+      "owner_cost_per_million_tokens": 10.00
+    },
+    {
+      "id": "Provider-5/o1-mini",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "o1-mini model",
+      "owner_cost_per_million_tokens": 4.4
+    },
+    {
+      "id": "Provider-5/qwen-2.5-coder-32b",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "Qwen 2.5 Coder 32B model",
+      "owner_cost_per_million_tokens": 0.80
+    },
+    {
+      "id": "Provider-5/llama-3.3-70b",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "Llama 3.3 70B model",
+      "owner_cost_per_million_tokens": 0.40
+    },
+    {
+      "id": "Provider-5/deepseek-v3",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "DeepSeek V3 model",
+      "owner_cost_per_million_tokens": 1.30
+    },
+    {
+      "id": "Provider-5/claude-3.7-sonnet",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "Claude 3.5 Haiku model",
+      "owner_cost_per_million_tokens": 15.00
+    },
+    {
+      "id": "Provider-5/deepseek-r1-distill-qwen-32b",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "DeepSeek R1 Distill Qwen 32B model",
+      "owner_cost_per_million_tokens": 0.60
+    },
+    {
+      "id": "Provider-5/deepseek-r1",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "DeepSeek R1 model",
+      "owner_cost_per_million_tokens": 3.0
+    },
+    {
+      "id": "Provider-5/deepseek-r1-llama-70b",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "DeepSeek R1 Llama 70B model",
+      "owner_cost_per_million_tokens": 0.75
+    },
+    {
+      "id": "Provider-5/gemini-2.0-flash",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "Gemini 2.0 Flash model",
+      "owner_cost_per_million_tokens": 0.60
+    },
+    {
+      "id": "Provider-5/gemini-2.0-flash-thinking",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "Gemini 2.0 Flash Thinking model",
+      "owner_cost_per_million_tokens": 0.60
+    },
+    {
+      "id": "Provider-5/gpt-4o-audio-preview",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "GPT-4o model with audio generation capabilities",
+      "owner_cost_per_million_tokens": 12.00,
+      "type": "audio"
+    },
+    {
+      "id": "Provider-5/flux-pro",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "High-quality image generation model for creating detailed visuals from text prompts.",
+      "owner_cost_per_million_tokens": 8.00,
+      "type": "image"
+    },
+    {
+      "id": "Provider-5/flux-schnell",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "Fast image generation model optimized for quick turnaround times.",
+      "owner_cost_per_million_tokens": 6.00,
+      "type": "image"
+    },
+    {
+      "id": "Provider-6/flux-schnell",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "Fast image generation model (default) from Provider 6",
+      "owner_cost_per_million_tokens": 6.00,
+      "type": "image"
+    },
+    {
+      "id": "Provider-6/flux-dev",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "Developer image generation model from Provider 6",
+      "owner_cost_per_million_tokens": 7.00,
+      "type": "image"
+    },
+    {
+      "id": "Provider-6/sana-6b",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "DevsDoCode",
+      "permission": [],
+      "description": "SANA 1.6B image generation model from Provider 6",
+      "owner_cost_per_million_tokens": 8.00,
+      "type": "image"
+    },
+    {
+      "id": "Provider-7/gpt-4o",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "openai",
+      "permission": [],
+      "description": "GPT-4o model from Provider 7",
+      "owner_cost_per_million_tokens": 10.00
+    },
+    {
+      "id": "Provider-7/gemini-2.0-flash",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "google",
+      "permission": [],
+      "description": "Gemini 2.0 Flash model from Provider 7",
+      "owner_cost_per_million_tokens": 0.60
+    },
+    {
+      "id": "Provider-7/gpt-4o-mini",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "openai",
+      "permission": [],
+      "description": "GPT-4o-mini model from Provider 7",
+      "owner_cost_per_million_tokens": 0.60
+    },
+    {
+      "id": "Provider-7/grok-2",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "x-ai",
+      "permission": [],
+      "description": "Grok-2 model from Provider 7",
+      "owner_cost_per_million_tokens": 5.00
+    },
+    {
+      "id": "Provider-7/command-a",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "cohere",
+      "permission": [],
+      "description": "Command-A model from Provider 7",
+      "owner_cost_per_million_tokens": 3.00
+    },
+    {
+      "id": "Provider-7/claude-3.5-sonnet",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "anthropic",
+      "permission": [],
+      "description": "Claude 3.5 Sonnet model from Provider 7",
+      "owner_cost_per_million_tokens": 8.00
+    },
+    {
+      "id": "Provider-7/claude-3.5-sonnet-v2",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "anthropic",
+      "permission": [],
+      "description": "Claude 3.5 Sonnet V2 model from Provider 7",
+      "owner_cost_per_million_tokens": 8.00
+    },
+    {
+      "id": "Provider-7/claude-3.7-sonnet",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "anthropic",
+      "permission": [],
+      "description": "Claude 3.7 Sonnet model from Provider 7",
+      "owner_cost_per_million_tokens": 15.00
+    },
+    {
+      "id": "Provider-7/gpt-4.5-preview",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "openai",
+      "permission": [],
+      "description": "GPT-4.5 Preview model from Provider 7",
+      "owner_cost_per_million_tokens": 10.00
+    },
+    {
+      "id": "Provider-7/gpt-4.5",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "openai",
+      "permission": [],
+      "description": "GPT-4.5 model from Provider 7",
+      "owner_cost_per_million_tokens": 10.00
+    },
+    {
+      "id": "Provider-7/o1",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "openai",
+      "permission": [],
+      "description": "O1 model from Provider 7",
+      "owner_cost_per_million_tokens": 15.00
+    },
+    {
+      "id": "Provider-7/chatgpt-4o-latest",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "nextchat",
+      "permission": [],
+      "description": "ChatGPT-4o Latest model from Provider 7",
+      "owner_cost_per_million_tokens": 10.00
+    },
+    {
+      "id": "Provider-7/sonar-pro",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "perplexity",
+      "permission": [],
+      "description": "Sonar Pro model from Provider 7",
+      "owner_cost_per_million_tokens": 5.00
+    },
+    {
+      "id": "Provider-7/grok-3",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "x-ai",
+      "permission": [],
+      "description": "Grok-3 model from Provider 7",
+      "owner_cost_per_million_tokens": 8.00
+    },
+    {
+      "id": "Provider-7/gpt-4o-mini-search-preview",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "openai",
+      "permission": [],
+      "description": "GPT-4o Mini Search Preview model from Provider 7",
+      "owner_cost_per_million_tokens": 0.80
+    },
+    {
+      "id": "Provider-7/deepseek-r1",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "deepseek",
+      "permission": [],
+      "description": "DeepSeek R1 model from Provider 7",
+      "owner_cost_per_million_tokens": 3.00
+    },
+    {
+      "id": "Provider-7/deepseek-v3",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "deepseek",
+      "permission": [],
+      "description": "DeepSeek V3 model from Provider 7",
+      "owner_cost_per_million_tokens": 1.30
+    },
+    {
+      "id": "Provider-8/llama-4-maverick:free",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "llama-4-maverick:free model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/llama-4-maverick",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "llama-4-maverick model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/llama-4-scout:free",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "llama-4-scout:free model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/llama-4-scout",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "llama-4-scout model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gemini-2.5-pro-preview-03-25",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gemini-2.5-pro-preview-03-25 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/quasar-alpha",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "quasar-alpha model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/deepseek-v3-base:free",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "deepseek-v3-base:free model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/deepseek-chat-v3-0324:free",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "deepseek-chat-v3-0324:free model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/deepseek-chat-v3-0324",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "deepseek-chat-v3-0324 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/o1-pro",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "o1-pro model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/command-a",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "command-a model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gpt-4o-mini-search-preview",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gpt-4o-mini-search-preview model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gpt-4o-search-preview",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gpt-4o-search-preview model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/sonar-reasoning-pro",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "sonar-reasoning-pro model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/sonar-reasoning",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "sonar-reasoning model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/sonar-pro",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "sonar-pro model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gpt-4.5-preview",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gpt-4.5-preview model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gemini-2.0-flash-lite-001",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gemini-2.0-flash-lite-001 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.7-sonnet",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.7-sonnet model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.7-sonnet:thinking",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.7-sonnet:thinking model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.7-sonnet:beta",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.7-sonnet:beta model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/o3-mini-high",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "o3-mini-high model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gemini-2.0-flash-001",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gemini-2.0-flash-001 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gemini-2.0-pro-exp-02-05:free",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gemini-2.0-pro-exp-02-05:free model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/o3-mini",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "o3-mini model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gemini-2.0-flash-thinking-exp:free",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gemini-2.0-flash-thinking-exp:free model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/deepseek-r1:free",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "deepseek-r1:free model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/deepseek-r1",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "deepseek-r1 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/grok-2-vision-1212",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "grok-2-vision-1212 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/grok-2-1212",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "grok-2-1212 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.5-haiku:beta",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.5-haiku:beta model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.5-haiku",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.5-haiku model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.5-haiku-20241022:beta",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.5-haiku-20241022:beta model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.5-haiku-20241022",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.5-haiku-20241022 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.5-sonnet:beta",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.5-sonnet:beta model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.5-sonnet",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.5-sonnet model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/o1-preview",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "o1-preview model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/o1-preview-2024-09-12",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "o1-preview-2024-09-12 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/o1-mini",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "o1-mini model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/o1-mini-2024-09-12",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "o1-mini-2024-09-12 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/chatgpt-4o-latest",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "chatgpt-4o-latest model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gpt-4o-2024-08-06",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gpt-4o-2024-08-06 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gpt-4o-mini",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gpt-4o-mini model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gpt-4o-mini-2024-07-18",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gpt-4o-mini-2024-07-18 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.5-sonnet-20240620:beta",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.5-sonnet-20240620:beta model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3.5-sonnet-20240620",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3.5-sonnet-20240620 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gemini-flash-1.5",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gemini-flash-1.5 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gpt-4o",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gpt-4o model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gpt-4o:extended",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gpt-4o:extended model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/gpt-4o-2024-05-13",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "gpt-4o-2024-05-13 model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3-haiku:beta",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3-haiku:beta model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3-haiku",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3-haiku model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3-opus:beta",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3-opus:beta model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3-opus",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3-opus model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3-sonnet:beta",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3-sonnet:beta model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-8/claude-3-sonnet",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Provider 8",
+      "permission": [],
+      "description": "claude-3-sonnet model from Provider 8",
+      "owner_cost_per_million_tokens": 0.00
+    },
+    {
+      "id": "Provider-9/gpt-4.1",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Azure",
+      "permission": [],
+      "description": "Azure OpenAI gpt-4.1 model",
+      "owner_cost_per_million_tokens": 2.00
+    },
+    {
+      "id": "Provider-9/o4-mini",
+      "object": "model",
+      "created": 1700000000,
+      "owned_by": "Azure",
+      "permission": [],
+      "description": "Azure OpenAI o4-mini model (Input: 32768, Output: 4096)",
+      "owner_cost_per_million_tokens": 4.40
+    }
+  ]
+}
